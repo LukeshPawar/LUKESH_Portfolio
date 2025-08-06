@@ -1,4 +1,4 @@
-# Utkarsh Raj - AI Developer & Full Stack Engineer Portfolio
+# Lukesh Pawar - AI Developer & Full Stack Engineer Portfolio
 
 This is the source code for my personal portfolio website, designed to showcase my skills, projects, and professional journey. The site is built with **React** and **Tailwind CSS** and features a modern, dynamic, and fully responsive design with smooth animations powered by **Framer Motion**.
 
